@@ -1,0 +1,48 @@
+:root{
+    --blanco: #fff;
+    --oscuro: #212121;
+    --primario: #FFC107;
+    --secundario: #0097A7;
+    --gris: #757575; 
+}
+html{
+    font-size: 62.5%;}
+body{
+    font-family: "Krub", sans-serif;
+    font-size: 16px;}  /* 1rem = 10px */
+span{/* para el texto freelancer */
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+    .contenedor{
+    width: 120rem;
+    margin: 0 auto;
+}
+.title{ 
+    font-size: 3rem;
+    text-align: center;
+}
+.subtitle {
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+}
+.nav-bg{
+    background-color: var(--secundario);
+}
+.navegation-principal{
+    display: flex;
+    justify-content: space-evenly;
+}
+.navegation-principal a{
+    padding: 1rem;
+    color: var(--blanco);
+    text-decoration: none;
+    font-size: 2rem;
+    font-weight: bold;
+}
+.navegation-principal a:hover{
+    background-color: var(--primario);
+    color: var(--oscuro);
+}
+
